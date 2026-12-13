@@ -1,12 +1,11 @@
 <?php
 // DATABASE CONNECTION (leader only).
-// Include this file only in pages that need the database:
-//   require_once 'includes/db.php';   then use $pdo
+// Use it with:  require_once __DIR__ . '/config/db.php';   then use $pdo
 
-if (!file_exists(__DIR__ . '/../config.php')) {
-    die('config.php is missing. Copy config.sample.php to config.php first.');
+if (!file_exists(__DIR__ . '/config.php')) {
+    die('backend/config/config.php is missing. Copy config.sample.php to config.php first.');
 }
-require __DIR__ . '/../config.php';
+require __DIR__ . '/config.php';
 
 try {
     $pdo = new PDO(

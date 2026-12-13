@@ -1,6 +1,5 @@
 <?php
-// SMALL HELPER FUNCTIONS (leader only).
-// TODO (leader): add validation helpers for the reservation form here.
+// VIEW HELPERS (leader only).
 
 // Safely print user text inside HTML.
 function e($text) {

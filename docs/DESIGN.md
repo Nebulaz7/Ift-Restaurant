@@ -10,7 +10,7 @@ The goal is a site that looks like a real restaurant made it, not like a default
 - **Opening hours:** TBD (example: Mon to Fri 11:00 to 22:00, Sat to Sun 10:00 to 23:00)
 - **Phone / email:** TBD
 
-## Colors (defined once in `css/style.css` as variables)
+## Colors (defined once in `frontend/css/base.css` as variables)
 | Variable | Value | Use |
 |---|---|---|
 | `--color-bg` | `#FBF6EE` | page background (warm cream) |

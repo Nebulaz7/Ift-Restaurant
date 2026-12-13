@@ -1,4 +1,4 @@
--- Run this in phpMyAdmin: create a database called ift_restaurant, then Import this file.
+-- Run in phpMyAdmin: Import this file. It creates the database and tables.
 CREATE DATABASE IF NOT EXISTS ift_restaurant;
 USE ift_restaurant;
 
@@ -13,5 +13,3 @@ CREATE TABLE IF NOT EXISTS reservations (
   special_request VARCHAR(255) NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
--- TODO (leader): add a menu_items table if the menu should come from the database.

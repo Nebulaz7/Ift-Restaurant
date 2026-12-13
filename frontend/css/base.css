@@ -1,4 +1,4 @@
-/* GLOBAL STYLES (leader only). Page CSS goes in its own file, not here. */
+/* GLOBAL STYLES (leader only). Page styles go in css/pages/<page>.css, not here. */
 
 :root {
   --color-bg: #FBF6EE;
@@ -53,7 +53,6 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
 
 .section { padding: var(--space-6) 0; }
 
-/* Buttons */
 .btn {
   display: inline-block;
   padding: 12px 24px;
@@ -104,7 +103,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
 }
 .site-nav.open { display: flex; }
 .site-nav a { color: #fff; text-decoration: none; padding: 8px 0; }
-.site-nav a:hover, .site-nav a.active { color: var(--color-accent); }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--color-accent); }
 
 /* Footer */
 .site-footer {

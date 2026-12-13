@@ -1,5 +1,5 @@
 <?php
-// Copy this file to config.php and fill in your own values.
+// Copy this file to config.php (same folder) and fill in your own values.
 // config.php is ignored by git, so never commit it.
 
 $db_host = 'localhost';

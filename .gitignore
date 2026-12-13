@@ -1,5 +1,5 @@
 # Real database login, never commit this
-config.php
+backend/config/config.php
 
 # OS and editor junk
 .DS_Store
