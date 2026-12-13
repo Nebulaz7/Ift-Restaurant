@@ -1,25 +1,25 @@
 # TASKS.md: Who does what
 
-Rule: only touch your own files. Ask the leader (Nebulaz) if you need a change somewhere else.
+Rule: only touch your own files. That is how we avoid merge conflicts. Ask the leader (Nebulaz) if you need a change somewhere else.
 Deadlines: TBD (leader fills in). Internal deadline is always a few days before the real one.
 
 ## Team leader: Nebulaz
-- Files: `includes/*`, `css/style.css`, `process_reservation.php`, `database/*`, `config.sample.php`, `.gitignore`, `README.md`
-- Does: skeleton, shared header and footer, database, PHP form processing, merging everyone's work, code review.
+- Files: everything in `backend/` and `database/`, `frontend/css/base.css`, `frontend/js/main.js`, the header and footer blocks in every HTML page, `README.md`, repo config files
+- Does: skeleton, database, PHP form processing, merging everyone's work, code review.
 
 ## Coders
 
 ### Mofifoluwa: Home and About
-- Files: `index.php`, `about.php`, `css/home.css`, `css/about.css`
+- Files: `frontend/index.html`, `frontend/pages/about.html`, `frontend/css/pages/home.css`, `frontend/css/pages/about.css`
 - Done when: both pages match `docs/DESIGN.md`, work on phone and desktop, all links work, images have alt text.
 
 ### DAVE: Menu
-- Files: `menu.php`, `css/menu.css`
+- Files: `frontend/pages/menu.html`, `frontend/css/pages/menu.css`
 - Done when: all 5 categories shown, every item has name, description and price in Naira, category jump links work, readable on phone.
 
 ### Philips: Reservation and Contact
-- Files: `reservation.php`, `contact.php`, `css/reservation.css`, `css/contact.css`, `js/reservation.js`
-- Done when: form has all fields with labels, `method="POST"` and `action="process_reservation.php"`, JavaScript shows friendly errors before submit, contact page has address, hours, phone, email and map.
+- Files: `frontend/pages/reservation.html`, `frontend/pages/contact.html`, `frontend/css/pages/reservation.css`, `frontend/css/pages/contact.css`, `frontend/js/pages/reservation.js`
+- Done when: form has all fields with labels, `method="POST"` and `action="../../backend/process_reservation.php"`, JavaScript shows friendly errors before submit, contact page has address, hours, phone, email and map.
 
 ## Content
 
@@ -36,14 +36,14 @@ Deadlines: TBD (leader fills in). Internal deadline is always a few days before 
 ## Images
 
 ### sonnex: Food and menu images
-- Files: `images/menu/*`, `images/ui/*`
+- Files: `frontend/assets/images/menu/*`, `frontend/assets/images/ui/*`, `docs/credits/menu-images.md`
 - Find 8 to 12 food photos matching the menu. JPG or WebP, 800px wide, under 300KB. Lowercase file names.
-- Write alt text for each image in `docs/CREDITS.md` (file name, alt text, source link).
+- Write alt text and the source link for each image in `docs/credits/menu-images.md`.
 
 ### swagman: Hero and ambience images
-- Files: `images/hero/*`, `images/about/*`
+- Files: `frontend/assets/images/hero/*`, `frontend/assets/images/about/*`, `docs/credits/site-images.md`
 - Find 1 hero image (1600px wide), 3 to 5 restaurant or kitchen images for About, and a logo if the group wants one.
-- Log each image in `docs/CREDITS.md` the same way as sonnex.
+- Log each image in `docs/credits/site-images.md` the same way as sonnex.
 
 ## Testing and presentation
 

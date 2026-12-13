@@ -1,0 +1,2 @@
+# Stops people opening config files from the browser (Apache 2.4)
+Require all denied

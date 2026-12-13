@@ -7,8 +7,8 @@
    git clone https://github.com/Nebulaz7/Ift-Restaurant.git
    ```
 3. Start **Apache** and **MySQL** in the XAMPP control panel.
-4. Open `http://localhost/phpmyadmin`, create a database called `ift_restaurant`, click Import and choose `database/schema.sql`, then `database/seed.sql`.
-5. In the project folder, copy `config.sample.php` to `config.php` (the leader will tell you the values).
+4. Open `http://localhost/phpmyadmin`, click Import and choose `database/table.sql`, then `database/seed.sql`.
+5. In `backend/config/`, copy `config.sample.php` to `config.php` (the leader will tell you the values).
 6. Open `http://localhost/Ift-Restaurant/` in your browser. If you see the site, you are ready.
 
 ## 2. Daily workflow
@@ -20,7 +20,7 @@ git pull
 git checkout -b yourname-task      # example: dave-menu-page
 ```
 
-Work on your files only (see `docs/TASKS.md`). Check in the browser often. When something works:
+Work on your files only (see `docs/TASKS.md`). Inside an HTML page, edit only between the `PAGE CONTENT` comments. Check in the browser often. When something works:
 
 ```
 git add .
@@ -49,12 +49,13 @@ AI is allowed, but you are responsible for what you submit. Your lecturer may as
 - Only edit your own files.
 - Commit small and often.
 - Lowercase file names, no spaces.
-- Images go in the correct `images/` subfolder, under 300KB.
+- Images go in the correct `frontend/assets/images/` subfolder, under 300KB.
 - Never commit `config.php`.
-- If you copied an image, add its source in `docs/CREDITS.md`.
+- If you copied an image, add its source in your credits file in `docs/credits/`.
+- Install the **EditorConfig** extension in VS Code so everyone's formatting matches.
 
 ## 5. Common problems
-- **Page shows PHP code or downloads:** you opened the file directly. Use `http://localhost/Ift-Restaurant/...` instead.
+- **Form gives 404 or shows PHP code:** open the site through `http://localhost/Ift-Restaurant/frontend/...`, not by double clicking the file.
 - **Cannot connect to database:** MySQL is not running in XAMPP, or `config.php` is wrong.
 - **CSS not updating:** hard refresh with Ctrl + Shift + R.
 - **Push rejected:** run `git pull` first, then push again.
