@@ -30,7 +30,17 @@ docs/       DESIGN.md  TASKS.md  CREDITS.md
 ## Hard rules
 1. **Only edit the files listed for your person in `docs/TASKS.md`.** If you think another file needs a change, say so to the user and stop. Do not edit it.
 2. **Never edit** `includes/header.php`, `includes/footer.php`, `includes/db.php`, or the `:root` variables in `css/style.css`. Only the team leader changes those.
-3. Every page starts with `<?php include 'includes/header.php'; ?>` and ends with `<?php include 'includes/footer.php'; ?>`. Do not write your own `<html>`, `<head>` or nav in a page.
+3. Every page already has this start and end. Keep it:
+   ```php
+   <?php
+   $page_title = 'Menu';
+   $page_css   = 'menu.css';
+   include 'includes/header.php';
+   ?>
+   ... your page content ...
+   <?php include 'includes/footer.php'; ?>
+   ```
+   Do not write your own `<html>`, `<head>` or nav in a page.
 4. Page specific CSS goes in that page's own CSS file (example: `css/menu.css`). Never put page CSS in `style.css`.
 5. Use the CSS variables from `style.css` (colors, fonts, spacing). Never hard code a new color or font.
 6. Do not reformat or rewrite whole files. Make the smallest change that does the job.

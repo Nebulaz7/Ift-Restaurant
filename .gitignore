@@ -1,0 +1,8 @@
+# Real database login, never commit this
+config.php
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
