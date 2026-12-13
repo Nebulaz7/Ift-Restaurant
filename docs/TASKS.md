@@ -1,7 +1,7 @@
 # TASKS.md: Who does what
 
 Rule: only touch your own files. That is how we avoid merge conflicts. Ask the leader (Nebulaz) if you need a change somewhere else.
-Deadlines: TBD (leader fills in). Internal deadline is always a few days before the real one.
+Deadlines: December 20th. Internal deadline is always a few days before the real one.
 
 ## Team leader: Nebulaz
 - Files: everything in `backend/` and `database/`, `frontend/css/base.css`, `frontend/js/main.js`, the header and footer blocks in every HTML page, `README.md`, repo config files
@@ -58,4 +58,4 @@ Deadlines: TBD (leader fills in). Internal deadline is always a few days before 
 - Make the slides: problem, our solution, pages overview, live demo of the reservation form, challenges, what we learned. Also print and bind the final report and any required hard copies.
 
 ## If someone is stuck or missing
-Tell the leader by the internal deadline minus 2 days. Do not wait until the last day.
+Tell the leader by the internal deadline is December 18th. Do not wait until the last day.
