@@ -53,7 +53,7 @@ Use the primary color sparingly. Most of the page should be cream, white and dar
 - Real food photography: warm light, close ups, natural colors. No cartoons, no clip art, no obvious stock people smiling at laptops.
 - Hero: 1600px wide. Cards: 800px wide. Save as JPG or WebP under 300KB.
 - Name files clearly: `jollof-rice.jpg`, `hero-main.jpg`, `about-kitchen.jpg`.
-- Log the source of every image in `docs/CREDITS.md`. Use free sites (Unsplash, Pexels, Pixabay).
+- Log the source of every image in your credits file in `docs/credits/`. Use free sites (Unsplash, Pexels, Pixabay).
 
 ## Do NOT do this (common AI mistakes)
 - No purple or blue gradients, no neon, no glassmorphism.
