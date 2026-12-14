@@ -1,2 +1,175 @@
 /* home page styles. Only the owner listed in docs/TASKS.md edits this file. */
 /* Use the variables from base.css (var(--color-primary) etc). Mobile first. */
+
+/* Hero section */
+.home-hero {
+  display: flex;
+  align-items: center;
+  min-height: 420px;
+  padding: 64px 0;
+  background-color: var(--color-dark);
+  color: var(--color-surface);
+  text-align: center;
+}
+
+/* TODO: Add the approved hero image as a background when it is provided. */
+
+.home-hero .container {
+  width: 100%;
+}
+
+.home-hero h1 {
+  margin-bottom: 16px;
+  color: var(--color-surface);
+}
+
+.home-hero p {
+  max-width: 600px;
+  margin: 0 auto 32px;
+  color: var(--color-surface);
+}
+
+/* Homepage buttons */
+.home-button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.home-button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.home-button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+/* Popular dishes section */
+.popular-dishes {
+  background-color: var(--color-bg);
+}
+
+.popular-dishes h2 {
+  margin-bottom: 24px;
+  color: var(--color-text);
+}
+
+/* Dish cards will use these styles when the menu content is ready. */
+.dish-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.dish-card {
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--color-surface);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.dish-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.dish-card-content {
+  padding: 24px;
+}
+
+.dish-card h3 {
+  margin-bottom: 8px;
+  color: var(--color-text);
+}
+
+.dish-card p {
+  margin-bottom: 8px;
+  color: var(--color-muted);
+}
+
+/* About teaser section */
+.home-about {
+  background-color: var(--color-surface);
+}
+
+.home-about h2 {
+  margin-bottom: 16px;
+  color: var(--color-text);
+}
+
+.home-about p {
+  max-width: 600px;
+  margin-bottom: 24px;
+  color: var(--color-muted);
+}
+
+/* Opening hours section */
+.opening-hours {
+  background-color: var(--color-dark);
+  color: var(--color-surface);
+}
+
+.opening-hours h2 {
+  margin-bottom: 16px;
+  color: var(--color-surface);
+}
+
+.opening-hours p {
+  color: var(--color-surface);
+}
+
+/* Final call-to-action section */
+.home-cta {
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.home-cta h2 {
+  margin-bottom: 16px;
+  color: var(--color-text);
+}
+
+.home-cta p {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  color: var(--color-muted);
+}
+
+/* Tablet layout */
+@media (min-width: 768px) {
+  .home-hero {
+    min-height: 520px;
+    padding: 96px 0;
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-about .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+/* Desktop layout */
+@media (min-width: 1024px) {
+  .dish-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .home-hero {
+    min-height: 600px;
+  }
+}
