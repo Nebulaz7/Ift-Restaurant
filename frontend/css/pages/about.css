@@ -113,3 +113,27 @@
   }
 }
 
+
+/* About page supporting images */
+.about-serving img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  margin-top: 24px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.about-team-images {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .about-team-images {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
