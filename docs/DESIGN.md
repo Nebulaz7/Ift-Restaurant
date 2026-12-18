@@ -3,7 +3,7 @@
 The goal is a site that looks like a real restaurant made it, not like a default AI template. Follow this file exactly. Anything marked TBD must be decided by the group and filled in by the leader.
 
 ## Brand
-- **Restaurant name:** TBD
+- **IFT Food Republic:** TBD
 - **Cuisine / style:** TBD (example: modern Nigerian grill and small chops)
 - **Tagline:** TBD
 - **Location:** TBD (use a real or believable address)
@@ -43,7 +43,7 @@ Use the primary color sparingly. Most of the page should be cream, white and dar
 - **Form:** one column on phones, two columns on desktop where it makes sense. Labels above inputs. Inputs at least 44px tall. Errors in red text under the field.
 
 ## Page layouts
-- **Home:** full width hero image with dark overlay, restaurant name, tagline and a "Reserve a Table" button. Then "Popular Dishes" (3 or 4 cards), a short About teaser with a photo, opening hours strip, and a final call to action.
+- **Home:** full width hero image with dark overlay, IFT Food Republic, tagline and a "Reserve a Table" button. Then "Popular Dishes" (3 or 4 cards), a short About teaser with a photo, opening hours strip, and a final call to action.
 - **About:** story section (text + photo side by side on desktop), "What we serve" section, 3 values or highlights, a team or chef section.
 - **Menu:** categories (Starters, Mains, Sides, Desserts, Drinks). Each item has name, short description, price. Category navigation at top that jumps to each section. Photos on some items, not all.
 - **Reservation:** short intro text, the form (name, phone, email, date, time, party size, special request), side box with opening hours and phone number.

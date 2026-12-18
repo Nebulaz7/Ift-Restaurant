@@ -4,7 +4,7 @@ Write all the text for the site here. Coders copy from this file. Replace each T
 Use warm, short sentences. Prices in Naira, like ₦3,500.
 
 ## Basics
-- Restaurant name: TODO
+- IFT Food Republic: TODO
 - Tagline: TODO
 - Address: TODO
 - Phone: TODO
