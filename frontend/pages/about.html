@@ -4,174 +4,167 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Discover the story, food and people behind IFT Food Republic. Authentic Taste. Modern Table."
-  >
-
+  <meta name="description" content="Discover the story, food and people behind IFT Food Republic.">
   <title>About Us | IFT Food Republic</title>
 
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/pages/about.css">
 </head>
-
 <body>
 
   <!-- TEAM LEADER ONLY: HEADER START -->
-
   <header class="site-header">
-    <div class="container">
-      <a href="../index.html" class="logo">
-        IFT Food Republic
-      </a>
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">IFT Food Republic</a>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="../index.html">Home</a>
         <a href="about.html" aria-current="page">About</a>
         <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reservation</a>
         <a href="contact.html">Contact</a>
-        <a href="reservation.html">Reservations</a>
       </nav>
     </div>
   </header>
-
   <!-- TEAM LEADER ONLY: HEADER END -->
-
 
   <main>
 
     <!-- MOFIFOLUWA ONLY: PAGE CONTENT START -->
 
-    <!-- About story section -->
-    <section class="about-story section">
-      <div class="container">
-
-        <div class="about-story-content">
-          <h1>Our Story</h1>
+    <!-- Our Story -->
+    <section class="about-story">
+      <div class="container about-story-inner">
+        <div class="about-story-text">
+          <p class="section-label">OUR STORY</p>
+          <h1>Good food brings everyone together.</h1>
 
           <p>
-            IFT Food Republic began with a simple idea: the best meals
-            are the ones you share. Our founders spent years eating
-            their way through night markets, roadside grills and family
-            kitchens, and came home wanting one place where all of it
-            could sit on the same table.
+            IFT Food Republic began with a simple idea: the best meals are the
+            ones you share. Our founders spent years eating their way through
+            night markets, roadside grills and family kitchens, and came home
+            wanting one place where all of it could sit on the same table.
           </p>
 
           <p>
-            Today our open kitchen cooks those memories fresh every day.
-            We make our sauces and breads in-house and buy produce from
-            local suppliers. The result is food that feels like travel,
-            without the airport.
+            Today our open kitchen cooks those memories fresh every day. We
+            make our sauces and breads in-house and buy produce from local
+            suppliers. The result is food that feels like travel, without the
+            airport.
           </p>
         </div>
 
-        <img
-          src="../assets/images/about/restaurant-interior.jpg"
-          alt="Warm and welcoming interior of IFT Food Republic"
-          loading="lazy"
-        >
-
+        <div class="about-story-image">
+          <img
+            src="../assets/images/about/restaurant-interior.jpg"
+            alt="Warm and welcoming interior of IFT Food Republic"
+            loading="lazy"
+          >
+        </div>
       </div>
     </section>
 
+    <!-- What We Serve -->
+    <section class="about-serving">
+      <div class="container about-serving-inner">
+        <div class="about-serving-image">
+          <img
+            src="../assets/images/about/dining-experience.jpg"
+            alt="A welcoming dining experience at IFT Food Republic"
+            loading="lazy"
+          >
+        </div>
 
-    <!-- What we serve section -->
-    <section class="about-serving section">
-      <div class="container">
+        <div class="about-serving-text">
+          <p class="section-label">WHAT WE SERVE</p>
+          <h2>Local favourites, global inspiration.</h2>
 
-        <h2>What We Serve</h2>
+          <p>
+            We serve modern Nigerian cooking: the dishes you grew up loving,
+            made with fresh ingredients and finished with a contemporary touch.
+            Expect smoky suya and pepper soup, party jollof, ofada rice with
+            ayamase, and pounded yam with rich egusi, alongside grilled seafood,
+            steaks and pasta for those who want something different.
+          </p>
 
-        <p>
-          We serve modern Nigerian cooking: the dishes you grew up
-          loving, made with fresh ingredients and finished with a
-          contemporary touch. Expect smoky suya and pepper soup,
-          party jollof, ofada rice with ayamase, and pounded yam
-          with rich egusi, alongside grilled seafood, steaks and
-          pasta for those who want something different.
-        </p>
-
-        <p>
-          Our desserts and drinks, from puff puff with caramel to
-          chapman and zobo coolers, carry the same local spirit.
-          There are vegetarian options in every section of the menu,
-          and everything is cooked fresh to order.
-        </p>
-
-        <img
-          src="../assets/images/about/dining-experience.jpg"
-          alt="Guests enjoying a dining experience at IFT Food Republic"
-          loading="lazy"
-        >
-
+          <p>
+            Our desserts and drinks, from puff puff with caramel to chapman
+            and zobo coolers, carry the same local spirit. There are vegetarian
+            options on every section of the menu, and everything is cooked
+            fresh to order.
+          </p>
+        </div>
       </div>
     </section>
 
-
-    <!-- Restaurant highlights section -->
-    <section class="about-values section">
+    <!-- Our Values -->
+    <section class="about-values">
       <div class="container">
+        <div class="section-heading">
+          <p class="section-label">THE IFT EXPERIENCE</p>
+          <h2>What makes us different</h2>
+        </div>
 
-        <h2>What Makes Us Special</h2>
-
-        <div class="values-grid">
-
-          <article class="value-card">
+        <div class="about-values-grid">
+          <article class="about-value-card">
             <h3>Open Kitchen</h3>
             <p>
-              Watch every dish being made and enjoy the energy
-              and creativity of our kitchen.
+              Watch every dish being made fresh in our open kitchen.
             </p>
           </article>
 
-          <article class="value-card">
+          <article class="about-value-card">
             <h3>Made In-House</h3>
             <p>
-              Our sauces, breads and pickles are prepared in-house
-              with care and attention to detail.
+              Enjoy our house-made sauces, breads and pickles.
             </p>
           </article>
 
-          <article class="value-card">
-            <h3>Made to Share</h3>
+          <article class="about-value-card">
+            <h3>Made for Sharing</h3>
             <p>
-              Our shareable plates are designed to bring friends,
-              families and groups together around the table.
+              Discover shareable plates designed for groups, friends and family.
             </p>
           </article>
-
         </div>
       </div>
     </section>
 
+    <!-- Our Team -->
+    <section class="about-team">
+      <div class="container about-team-inner">
+        <div class="about-team-text">
+          <p class="section-label">MEET OUR TEAM</p>
+          <h2>Passion in every plate.</h2>
 
-    <!-- Meet the team section -->
-    <section class="about-team section">
-      <div class="container">
-
-        <h2>Meet Our Head Chef</h2>
-
-        <p>
-          Head Chef Maya Okafor leads a small, multicultural kitchen
-          team. Maya trained across three continents and builds the
-          menu around one rule: every dish must taste like someone's
-          favourite memory.
-        </p>
+          <p>
+            Head Chef Maya Okafor leads a small, multicultural kitchen team.
+            Maya trained across three continents and builds the menu around
+            one rule: every dish must taste like someone's favourite memory.
+          </p>
+        </div>
 
         <div class="about-team-images">
-
           <img
             src="../assets/images/about/restaurant-kitchen.jpg"
-            alt="The kitchen at IFT Food Republic where meals are prepared"
+            alt="The kitchen team preparing fresh dishes"
             loading="lazy"
           >
 
           <img
             src="../assets/images/about/restaurant-service.jpg"
-            alt="Restaurant staff providing welcoming dining service"
+            alt="Restaurant staff providing friendly table service"
             loading="lazy"
           >
-
         </div>
       </div>
     </section>
@@ -180,17 +173,15 @@
 
   </main>
 
-
   <!-- TEAM LEADER ONLY: FOOTER START -->
-
   <footer class="site-footer">
     <div class="container">
       <p>&copy; 2026 IFT Food Republic. All rights reserved.</p>
       <p>Authentic Taste. Modern Table.</p>
     </div>
   </footer>
-
   <!-- TEAM LEADER ONLY: FOOTER END -->
 
+  <script src="../js/main.js"></script>
 </body>
 </html>
