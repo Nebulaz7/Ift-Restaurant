@@ -22,6 +22,36 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full setup. Short version:
 ## Forms processed by PHP
 - Reservation form (`frontend/pages/reservation.html` posts to `backend/process_reservation.php`).
 
+## Live deployment (Azure VM)
+The site is also running on an Ubuntu VM (`ssh nocturne`).
+
+- URL: `http://20.164.202.119/`
+- Web server: Caddy 2 (serves the files and sends `.php` to PHP)
+- PHP: 8.1 FPM with `pdo_mysql`
+- Database: MySQL 8 (`ift_restaurant`)
+- App folder on the server: `/srv/ift-restaurant`
+- Database login: `/srv/ift-restaurant/backend/config/config.php` (created on the VM, never committed)
+
+### One time server setup
+1. Install `php8.1-fpm`, `php8.1-cli`, `php8.1-mysql`, `php8.1-mbstring` and `mysql-server`.
+2. Put the site files in `/srv/ift-restaurant`.
+3. Import `database/table.sql` and `database/seed.sql` into MySQL.
+4. Create a MySQL user (for example `ift_user`) with `SELECT, INSERT` on `ift_restaurant.*`.
+5. Copy `backend/config/config.sample.php` to `backend/config/config.php` and fill in the database values. Keep this file private (`www-data:www-data`, `600`).
+6. Add this block to `/etc/caddy/Caddyfile`, then reload Caddy (`sudo systemctl reload caddy`):
+
+```caddy
+http://20.164.202.119 {
+    root * /srv/ift-restaurant
+    encode zstd gzip
+    php_fastcgi unix//run/php/php8.1-fpm.sock
+    file_server
+}
+```
+
+### Updating the live site
+Copy the changed files from the repo to `/srv/ift-restaurant` on the VM. Do not overwrite the server's `backend/config/config.php`.
+
 ## Prototype features
 TODO: list anything that is only a prototype.
 
