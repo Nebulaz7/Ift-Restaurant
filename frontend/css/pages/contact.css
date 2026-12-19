@@ -248,7 +248,7 @@ body {
     }
   .nav-toggle { display: none; }
   .site-nav {
-    display: flex;
+    display: none;
     width: auto;
     flex-direction: row;
     gap: var(--space-3);
