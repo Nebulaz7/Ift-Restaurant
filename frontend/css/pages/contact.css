@@ -254,7 +254,7 @@ body {
     .map-container {
         padding: 25px;
     }
-  .nav-toggle { display: flex;
+  .nav-toggle { display: bloc;
         width: auto;
         flex-direction: row;
         gap: var(--space-3);
