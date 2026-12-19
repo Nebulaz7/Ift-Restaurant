@@ -254,11 +254,11 @@ body {
     .map-container {
         padding: 25px;
     }
-  .nav-toggle { display: flex; }
+  .nav-toggle { display: none; }
   .site-nav {
-    display: none;
+    display: flex;
     width: auto;
-    flex-direction: column;
+    flex-direction: row;
     gap: var(--space-3);
     padding-top: 0;
   }
