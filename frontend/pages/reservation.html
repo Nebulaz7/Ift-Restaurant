@@ -32,102 +32,134 @@
 
   <main>
     <!-- ===== PAGE CONTENT: owner edits ONLY between these markers (owner: Philips) ===== -->
-    <section class="section">
-      <div class="container">
-        <h1>Reservation</h1>
-        <p>TODO: reservation form. Use method="POST" and action="../../backend/process_reservation.php". Add opening hours side box.</p>
-      </div>
-    </section>
+    <section class="section reservation-section">
+      <div class="container reservation-layout">
 
-    <section class="reservation-section">
+        <!-- Reservation form card -->
+        <div class="reservation-card">
+          <div class="reservation-header">
+            <h1>Make a Reservation</h1>
+            <p>Book your table with us. We look forward to serving you.</p>
+          </div>
 
-        <div class="reservation-container">
+          <form id="reservationForm"
+                action="../../backend/process_reservation.php"
+                method="POST"
+                novalidate>
 
-            <div class="reservation-header">
-                <h1>Make a Reservation</h1>
-                <p>Book your table with us. We look forward to serving you.</p>
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                       maxlength="60" autocomplete="name"
+                       placeholder="Enter your full name" required
+                       aria-describedby="fullname-error">
+                <span class="field-error" id="fullname-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       maxlength="20" autocomplete="tel"
+                       placeholder="e.g. 0803 123 4567" required
+                       aria-describedby="phone-error">
+                <span class="field-error" id="phone-error"></span>
+              </div>
+
             </div>
 
-            <form id="reservationForm"
-                  action="../../backend/process_reservation.php"
-                  method="POST">
+            <div class="form-row">
 
-                <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address <span class="label-note">(optional)</span></label>
+                <input type="email" id="email" name="email"
+                       maxlength="100" autocomplete="email"
+                       placeholder="Enter your email"
+                       aria-describedby="email-error">
+                <span class="field-error" id="email-error"></span>
+              </div>
 
-                    <div class="form-group">
-                        <label for="fullname">Full Name</label>
-                        <input type="text" id="fullname" name="fullname"
-                               placeholder="Enter your full name" required>
-                    </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required
+                        aria-describedby="guests-error">
+                  <option value="">Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8">8 Guests</option>
+                  <option value="9">9 Guests</option>
+                  <option value="10">10 Guests</option>
+                  <option value="11">11 Guests</option>
+                  <option value="12">12 Guests</option>
+                  <option value="13">13 Guests</option>
+                  <option value="14">14 Guests</option>
+                  <option value="15">15 Guests</option>
+                  <option value="16">16 Guests</option>
+                  <option value="17">17 Guests</option>
+                  <option value="18">18 Guests</option>
+                  <option value="19">19 Guests</option>
+                  <option value="20">20 Guests</option>
+                </select>
+                <span class="field-error" id="guests-error"></span>
+              </div>
 
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email"
-                               placeholder="Enter your email" required>
-                    </div>
+            </div>
 
-                </div>
+            <div class="form-row">
 
-                <div class="form-row">
+              <div class="form-group">
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" name="date" required
+                       aria-describedby="date-error">
+                <span class="field-error" id="date-error"></span>
+              </div>
 
-                    <div class="form-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" name="phone"
-                               placeholder="Enter your phone number" required>
-                    </div>
+              <div class="form-group">
+                <label for="time">Reservation Time</label>
+                <input type="time" id="time" name="time" required
+                       aria-describedby="time-error">
+                <span class="field-error" id="time-error"></span>
+              </div>
 
-                    <div class="form-group">
-                        <label for="guests">Number of Guests</label>
-                        <select id="guests" name="guests" required>
-                            <option value="">Select guests</option>
-                            <option value="1">1 Guest</option>
-                            <option value="2">2 Guests</option>
-                            <option value="3">3 Guests</option>
-                            <option value="4">4 Guests</option>
-                            <option value="5">5 Guests</option>
-                            <option value="6">6 Guests</option>
-                            <option value="7">7 Guests</option>
-                            <option value="8">8 Guests</option>
-                            <option value="9">9 Guests</option>
-                            <option value="10">10 Guests</option>
-                        </select>
-                    </div>
+            </div>
 
-                </div>
+            <div class="form-group">
+              <label for="requests">Special Requests <span class="label-note">(optional)</span></label>
+              <textarea id="requests" name="requests" maxlength="255"
+                        placeholder="Allergies, special occasion, seating preference..."
+                        aria-describedby="requests-error"></textarea>
+              <span class="field-error" id="requests-error"></span>
+            </div>
 
-                <div class="form-row">
+            <p id="formMessage" role="alert"></p>
 
-                    <div class="form-group">
-                        <label for="date">Reservation Date</label>
-                        <input type="date" id="date" name="date" required>
-                    </div>
+            <button type="submit" class="btn submit-btn">Book Reservation</button>
 
-                    <div class="form-group">
-                        <label for="time">Reservation Time</label>
-                        <input type="time" id="time" name="time" required>
-                    </div>
-
-                </div>
-
-                <div class="form-group">
-                    <label for="requests">Special Requests</label>
-                    <textarea id="requests" name="requests"
-                              placeholder="Any special requests?"></textarea>
-                </div>
-
-                <div id="formMessage" role="alert"></div>
-
-                <button type="submit" class="submit-btn">
-                    Book Reservation
-                </button>
-
-            </form>
-
+          </form>
         </div>
 
-    </section>
+        <!-- Side box with opening hours and phone number -->
+        <aside class="reservation-info" aria-label="Opening hours and phone number">
+          <h2>Opening Hours</h2>
+          <ul>
+            <li><strong>Monday – Thursday:</strong> 10:00 AM – 10:00 PM</li>
+            <li><strong>Friday – Saturday:</strong> 10:00 AM – 11:30 PM</li>
+            <li><strong>Sunday:</strong> 12:00 PM – 9:00 PM</li>
+          </ul>
 
-    <script src="../js/pages/reservation.js"></script>
+          <h2>Call Us</h2>
+          <p><a href="tel:+2349151569180">(+234) 9151569180</a></p>
+          <p class="reservation-note">For groups of 6 or more, please call at least 48 hours ahead.</p>
+        </aside>
+
+      </div>
+    </section>
     <!-- ===== END PAGE CONTENT ===== -->
   </main>
 
