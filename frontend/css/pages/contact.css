@@ -254,13 +254,14 @@ body {
     .map-container {
         padding: 25px;
     }
-  .nav-toggle { display: none; }
+  .nav-toggle { display: flex;
+        width: auto;
+        flex-direction: row;
+        gap: var(--space-3);
+        padding-top: 0;}
   .site-nav {
-    display: flex;
-    width: auto;
-    flex-direction: row;
-    gap: var(--space-3);
-    padding-top: 0;
+    display: none;
+    
   }
   .section { padding: var(--space-7) 0; }
 }
