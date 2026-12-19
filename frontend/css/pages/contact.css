@@ -256,8 +256,8 @@ body {
     }
   .nav-toggle { display: flex;
         width: auto;
-        /* flex-direction: row; */
-        /* gap: var(--space-3); */
+        flex-direction: row;
+        gap: var(--space-3);
         /* padding-top: 0;} */
   .site-nav {
     display: none;
