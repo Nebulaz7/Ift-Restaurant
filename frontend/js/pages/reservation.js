@@ -6,6 +6,14 @@ const reservationForm = document.getElementById("reservationForm");
 const formMessage = document.getElementById("formMessage");
 const dateInput = document.getElementById("date");
 
+// Local XAMPP runs PHP too, so keep the relative form action there.
+// Anywhere else (like the Vercel copy of the site) send the form to the VM backend.
+const isLocalhost = window.location.hostname === "localhost" ||
+  window.location.hostname === "127.0.0.1";
+if (!isLocalhost) {
+  reservationForm.action = "http://20.164.202.119/backend/process_reservation.php";
+}
+
 // Stop visitors picking a date before today.
 const today = new Date();
 const localToday = new Date(
