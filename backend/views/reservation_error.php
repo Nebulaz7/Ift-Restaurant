@@ -22,14 +22,14 @@ require_once __DIR__ . '/../helpers/view.php';
   <!-- ===== HEADER: leader only, do not edit ===== -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="../frontend/index.html">IFT Food Republic</a>
+      <a class="logo" href="https://ift-restaurant-frontend.vercel.app/">IFT Food Republic</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="../frontend/index.html">Home</a>
-        <a href="../frontend/pages/about.html">About</a>
-        <a href="../frontend/pages/menu.html">Menu</a>
-        <a href="../frontend/pages/reservation.html">Reservation</a>
-        <a href="../frontend/pages/contact.html">Contact</a>
+        <a href="https://ift-restaurant-frontend.vercel.app/">Home</a>
+        <a href="https://ift-restaurant-frontend.vercel.app/pages/about.html">About</a>
+        <a href="https://ift-restaurant-frontend.vercel.app/pages/menu.html">Menu</a>
+        <a href="https://ift-restaurant-frontend.vercel.app/pages/reservation.html">Reservation</a>
+        <a href="https://ift-restaurant-frontend.vercel.app/pages/contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -58,7 +58,7 @@ require_once __DIR__ . '/../helpers/view.php';
           </p>
 
           <p>
-            <a href="../frontend/pages/reservation.html">Or open the reservation page again</a>
+            <a href="https://ift-restaurant-frontend.vercel.app/pages/reservation.html">Or open the reservation page again</a>
           </p>
 
         </div>
