@@ -256,6 +256,7 @@ body {
     }
   .nav-toggle { 
     display: flex; 
+    flex-direction: row;
     }
   .site-nav {
     display: none;
