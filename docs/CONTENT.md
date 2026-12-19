@@ -1,11 +1,19 @@
 • Name: IFT Food Republic
+
 • Tagline: Authentic Taste. Modern Table.
+
 • Address: 15, harmony street off alabata road ,Abeokuta ogun state
-• Phone: (234) 9151569180
+
+• Phone: (+234) 9151569180
+
 • Email:ift republic228@gmail.com
+
 • Hours: 
+
 • Monday to Thursday: 10:00 AM – 10:00 PM
+
 • Friday and Saturday: 10:00 AM – 11:30 PM
+
 • Sunday: 12:00 PM – 9:00 PM
 
 # Home page
