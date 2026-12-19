@@ -12,25 +12,25 @@
 }
 
 /* About Story Section */
-.about-story .container {
+.about-story-inner {
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
   align-items: center;
 }
 
-.about-story-content h1 {
+.about-story-text h1 {
   margin-bottom: 24px;
   color: var(--color-text);
 }
 
-.about-story-content p {
+.about-story-text p:not(.section-label) {
   margin-bottom: 16px;
   color: var(--color-muted);
   line-height: 1.8;
 }
 
-.about-story img {
+.about-story-image img {
   display: block;
   width: 100%;
   min-height: 260px;
@@ -44,22 +44,29 @@
   background-color: var(--color-surface);
 }
 
-.about-serving h2 {
+.about-serving-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.about-serving-text h2 {
   margin-bottom: 24px;
   color: var(--color-text);
 }
 
-.about-serving p {
+.about-serving-text p:not(.section-label) {
   margin-bottom: 16px;
   color: var(--color-muted);
   line-height: 1.8;
 }
 
-.about-serving img {
+.about-serving-image img {
   display: block;
   width: 100%;
+  min-height: 260px;
   max-height: 360px;
-  margin-top: 24px;
   border-radius: 8px;
   object-fit: cover;
 }
@@ -71,25 +78,25 @@
   text-align: center;
 }
 
-.values-grid {
+.about-values-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
 }
 
-.value-card {
+.about-value-card {
   padding: 24px;
   background-color: var(--color-surface);
   border-radius: 8px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-.value-card h3 {
+.about-value-card h3 {
   margin-bottom: 12px;
   color: var(--color-primary);
 }
 
-.value-card p {
+.about-value-card p {
   color: var(--color-muted);
   line-height: 1.7;
 }
@@ -99,12 +106,19 @@
   background-color: var(--color-surface);
 }
 
-.about-team h2 {
+.about-team-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.about-team-text h2 {
   margin-bottom: 24px;
   color: var(--color-text);
 }
 
-.about-team > .container > p {
+.about-team-text p:not(.section-label) {
   margin-bottom: 24px;
   color: var(--color-muted);
   line-height: 1.8;
@@ -124,7 +138,6 @@
   object-fit: cover;
 }
 
-
 /* =========================================
    TABLET RESPONSIVE STYLES
    ========================================= */
@@ -138,23 +151,39 @@
     padding: 80px 0;
   }
 
-  /* Story layout */
-  .about-story .container {
+  /* Story Layout */
+  .about-story-inner {
     grid-template-columns: 1fr 1fr;
     gap: 40px;
   }
 
-  .about-story img {
+  .about-story-image img {
     height: 100%;
     min-height: 340px;
   }
 
-  /* Highlights layout */
-  .values-grid {
+  /* What We Serve Layout */
+  .about-serving-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .about-serving-image img {
+    height: 100%;
+    min-height: 340px;
+  }
+
+  /* Highlights Layout */
+  .about-values-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  /* Team image layout */
+  /* Team Layout */
+  .about-team-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
   .about-team-images {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -162,9 +191,7 @@
   .about-team-images img {
     height: 300px;
   }
-
 }
-
 
 /* =========================================
    DESKTOP RESPONSIVE STYLES
@@ -179,16 +206,21 @@
     padding: 96px 0;
   }
 
-  .about-story .container {
+  .about-story-inner,
+  .about-serving-inner,
+  .about-team-inner {
     gap: 56px;
   }
 
-  .about-story img {
+  .about-story-image img {
+    min-height: 400px;
+  }
+
+  .about-serving-image img {
     min-height: 400px;
   }
 
   .about-team-images img {
     height: 360px;
   }
-
 }
