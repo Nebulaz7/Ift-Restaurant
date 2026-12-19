@@ -15,32 +15,65 @@ require_once __DIR__ . '/../helpers/view.php';
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../frontend/css/base.css">
+  <link rel="stylesheet" href="../frontend/css/pages/reservation.css">
 </head>
 <body>
 
-  <main class="section">
-    <div class="container">
-      <h1>Please Check Your Reservation</h1>
-
-      <p>We could not save your reservation yet. Please fix the following:</p>
-
-      <!-- List of validation errors -->
-      <ul>
-        <?php foreach ($errors as $error): ?>
-          <li><?php echo e($error); ?></li>
-        <?php endforeach; ?>
-      </ul>
-
-      <!-- history.back() keeps the values the visitor already typed -->
-      <p>
-        <button type="button" class="btn" onclick="history.back()">Go back and fix</button>
-      </p>
-
-      <p>
-        <a href="../frontend/pages/reservation.html">Or open the reservation page again</a>
-      </p>
+  <!-- ===== HEADER: leader only, do not edit ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../frontend/index.html">IFT Food Republic</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="../frontend/index.html">Home</a>
+        <a href="../frontend/pages/about.html">About</a>
+        <a href="../frontend/pages/menu.html">Menu</a>
+        <a href="../frontend/pages/reservation.html">Reservation</a>
+        <a href="../frontend/pages/contact.html">Contact</a>
+      </nav>
     </div>
+  </header>
+  <!-- ===== END HEADER ===== -->
+
+  <main>
+    <section class="section reservation-section">
+      <div class="container">
+        <div class="reservation-card">
+
+          <div class="reservation-header">
+            <h1>Please Check Your Reservation</h1>
+            <p>We could not save your reservation yet. Please fix the following:</p>
+          </div>
+
+          <!-- List of validation errors -->
+          <ul>
+            <?php foreach ($errors as $error): ?>
+              <li><?php echo e($error); ?></li>
+            <?php endforeach; ?>
+          </ul>
+
+          <!-- history.back() keeps the values the visitor already typed -->
+          <p>
+            <button type="button" class="btn" onclick="history.back()">Go back and fix</button>
+          </p>
+
+          <p>
+            <a href="../frontend/pages/reservation.html">Or open the reservation page again</a>
+          </p>
+
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- ===== FOOTER: leader only, do not edit ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 IFT Food Republic. Student project, not a real business.</p>
+    </div>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
+
+  <script src="../frontend/js/main.js"></script>
 </body>
 </html>

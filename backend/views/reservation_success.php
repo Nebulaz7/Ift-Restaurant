@@ -19,44 +19,77 @@ $readableTime = date('g:i A', strtotime($reservation['reservation_time']));
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../frontend/css/base.css">
+  <link rel="stylesheet" href="../frontend/css/pages/reservation.css">
 </head>
 <body>
 
-  <main class="section">
-    <div class="container">
-      <h1>Reservation Received</h1>
-
-      <p>
-        Thank you, <?php echo e($reservation['full_name']); ?>.
-        Your table is saved for
-        <?php echo e($readableDate); ?> at <?php echo e($readableTime); ?>.
-      </p>
-
-      <!-- Reservation summary -->
-      <h2>Your Details</h2>
-      <ul>
-        <li><strong>Name:</strong> <?php echo e($reservation['full_name']); ?></li>
-        <li><strong>Date:</strong> <?php echo e($readableDate); ?></li>
-        <li><strong>Time:</strong> <?php echo e($readableTime); ?></li>
-        <li><strong>Guests:</strong> <?php echo (int) $reservation['party_size']; ?></li>
-        <li><strong>Phone:</strong> <?php echo e($reservation['phone']); ?></li>
-        <li>
-          <strong>Email:</strong>
-          <?php echo $reservation['email'] !== '' ? e($reservation['email']) : 'Not provided'; ?>
-        </li>
-        <li>
-          <strong>Special requests:</strong>
-          <?php echo $reservation['special_request'] !== '' ? e($reservation['special_request']) : 'None'; ?>
-        </li>
-      </ul>
-
-      <!-- Links back to the site -->
-      <p>
-        <a class="btn" href="../frontend/index.html">Back to Home</a>
-        <a href="../frontend/pages/reservation.html">Make another reservation</a>
-      </p>
+  <!-- ===== HEADER: leader only, do not edit ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../frontend/index.html">IFT Food Republic</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="../frontend/index.html">Home</a>
+        <a href="../frontend/pages/about.html">About</a>
+        <a href="../frontend/pages/menu.html">Menu</a>
+        <a href="../frontend/pages/reservation.html">Reservation</a>
+        <a href="../frontend/pages/contact.html">Contact</a>
+      </nav>
     </div>
+  </header>
+  <!-- ===== END HEADER ===== -->
+
+  <main>
+    <section class="section reservation-section">
+      <div class="container">
+        <div class="reservation-card">
+
+          <div class="reservation-header">
+            <h1>Reservation Received</h1>
+            <p>
+              Thank you, <?php echo e($reservation['full_name']); ?>.
+              Your table is saved for
+              <?php echo e($readableDate); ?> at <?php echo e($readableTime); ?>.
+            </p>
+          </div>
+
+          <!-- Reservation summary -->
+          <h2>Your Details</h2>
+          <ul>
+            <li><strong>Name:</strong> <?php echo e($reservation['full_name']); ?></li>
+            <li><strong>Date:</strong> <?php echo e($readableDate); ?></li>
+            <li><strong>Time:</strong> <?php echo e($readableTime); ?></li>
+            <li><strong>Guests:</strong> <?php echo (int) $reservation['party_size']; ?></li>
+            <li><strong>Phone:</strong> <?php echo e($reservation['phone']); ?></li>
+            <li>
+              <strong>Email:</strong>
+              <?php echo $reservation['email'] !== '' ? e($reservation['email']) : 'Not provided'; ?>
+            </li>
+            <li>
+              <strong>Special requests:</strong>
+              <?php echo $reservation['special_request'] !== '' ? e($reservation['special_request']) : 'None'; ?>
+            </li>
+          </ul>
+
+          <!-- Links back to the site -->
+          <p>
+            <a class="btn" href="../frontend/index.html">Back to Home</a>
+            <a href="../frontend/pages/reservation.html">Make another reservation</a>
+          </p>
+
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- ===== FOOTER: leader only, do not edit ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 IFT Food Republic. Student project, not a real business.</p>
+    </div>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
+
+  <script src="../frontend/js/main.js"></script>
 </body>
 </html>
