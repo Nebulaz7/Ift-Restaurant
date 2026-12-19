@@ -254,7 +254,7 @@ body {
     .map-container {
         padding: 25px;
     }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: flex; }
   .site-nav {
     display: none;
     width: auto;
