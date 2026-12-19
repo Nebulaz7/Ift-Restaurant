@@ -11,7 +11,7 @@ const dateInput = document.getElementById("date");
 const isLocalhost = window.location.hostname === "localhost" ||
   window.location.hostname === "127.0.0.1";
 if (!isLocalhost) {
-  reservationForm.action = "http://20.164.202.119/backend/process_reservation.php";
+  reservationForm.action = "https://ift.20.164.202.119.nip.io/backend/process_reservation.php";
 }
 
 // Stop visitors picking a date before today.

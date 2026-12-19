@@ -25,7 +25,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full setup. Short version:
 ## Live deployment (Azure VM)
 The site is also running on an Ubuntu VM (`ssh nocturne`).
 
-- URL: `http://20.164.202.119/`
+- URL: `https://ift.20.164.202.119.nip.io/` (HTTPS via Caddy, free nip.io hostname for the VM IP; `http://20.164.202.119/` still works)
 - Web server: Caddy 2 (serves the files and sends `.php` to PHP)
 - PHP: 8.1 FPM with `pdo_mysql`
 - Database: MySQL 8 (`ift_restaurant`)
@@ -41,6 +41,13 @@ The site is also running on an Ubuntu VM (`ssh nocturne`).
 6. Add this block to `/etc/caddy/Caddyfile`, then reload Caddy (`sudo systemctl reload caddy`):
 
 ```caddy
+ift.20.164.202.119.nip.io {
+    root * /srv/ift-restaurant
+    encode zstd gzip
+    php_fastcgi unix//run/php/php8.1-fpm.sock
+    file_server
+}
+
 http://20.164.202.119 {
     root * /srv/ift-restaurant
     encode zstd gzip
