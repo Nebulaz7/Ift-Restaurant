@@ -465,13 +465,6 @@ h2 {
         padding: 12px 5px;
     }
 
-    .site-nav a:hover {
-        padding-left: 12px;
-    }
-
-
-    /* MOBILE HERO */
-
     .hero {
         min-height: 380px;
         padding: 60px 6%;
