@@ -1,298 +1,649 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu | IFT Food Republic</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <title>Menu | IFT Food Republic</title>
 
-  <link rel="stylesheet" href="../css/base.css">
-  <link rel="stylesheet" href="../css/pages/menu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/pages/menu.css">
+
 </head>
+
 <body>
 
-  <!-- ===== HEADER: leader only, do not edit ===== -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="../index.html">IFT Food Republic</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="menu.html" aria-current="page">Menu</a>
-        <a href="reservation.html">Reservation</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
-  <!-- ===== END HEADER ===== -->
+    <!-- HEADER -->
+    <header class="site-header">
 
+        <div class="container header-inner">
+
+            <a class="logo" href="../index.html">IFT Food Republic</a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                Menu
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html" aria-current="page">Menu</a>
+                <a href="reservation.html">Reservation</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
     <section class="hero">
+
         <div class="hero-content">
+
             <h1>Discover Our <span>Delicious</span> Menu</h1>
+
             <p>
                 Fresh ingredients, delicious flavours and meals
                 carefully prepared to give you an unforgettable experience.
             </p>
+
             <a href="#menu" class="hero-btn">Explore Our Menu</a>
+
         </div>
+
     </section>
 
+
+    <!-- MAIN MENU -->
     <main id="menu" class="menu-container">
 
         <div class="section-heading">
+
             <p>WHAT WE OFFER</p>
+
             <h2>Our Special Menu</h2>
+
             <span>Choose from our carefully selected meals.</span>
+
         </div>
+
 
         <!-- CATEGORY LINKS -->
         <div class="category-links">
+
             <a href="#starters">Starters</a>
             <a href="#main-meals">Main Meals</a>
             <a href="#rice-pasta">Rice & Pasta</a>
             <a href="#drinks">Drinks</a>
             <a href="#desserts">Desserts</a>
+
         </div>
 
-        <!-- CATEGORY 1 -->
+
+        <!-- STARTERS -->
         <section class="menu-category" id="starters">
 
             <div class="category-title">
+
                 <h2>Starters</h2>
+
                 <p>Delicious bites to get you started.</p>
+
             </div>
+
 
             <div class="menu-grid">
 
+
+                <!-- CHICKEN SPRING ROLLS -->
                 <div class="menu-card">
+
                     <div class="food-image">
-                    <img src="../assets/images/menu/springrolls.webp" alt="Fresh Garden Salad">
-                </div>
+
+                        <img
+                            src="../assets/images/menu/springrolls.webp"
+                            alt="Chicken Spring Rolls"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Chicken Spring Rolls</h3>
+
                         <p>Crispy rolls filled with seasoned chicken and fresh vegetables.</p>
+
                         <div class="price">₦3,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- CHICKEN WINGS -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/ift1.jpg" alt="fresh garden salad">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/ift1.jpg"
+                            alt="Spicy Chicken Wings and Jollof"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Spicy Chicken Wings and Jollof</h3>
+
                         <p>Juicy chicken wings coated in our special spicy sauce.</p>
+
                         <div class="price">₦5,000</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- FRESH GARDEN SALAD -->
                 <div class="menu-card">
-                  <img src="../assets/images/menu/frenchsalad.jpg" alt="Fresh Garden Salad">
-                    <div class="food-info">
-                        <h3>Fresh Garden Salad</h3>
-                        <p>A refreshing combination of fresh vegetables and dressing.</p>
-                        <div class="price">₦4,000</div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/frenchsalad.jpg"
+                            alt="Fresh Garden Salad"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
                     </div>
+
+                    <div class="food-info">
+
+                        <h3>Fresh Garden Salad</h3>
+
+                        <p>A refreshing combination of fresh vegetables and dressing.</p>
+
+                        <div class="price">₦4,000</div>
+
+                    </div>
+
                 </div>
+
 
             </div>
+
         </section>
 
-        <!-- CATEGORY 2 -->
+
+
+        <!-- MAIN MEALS -->
         <section class="menu-category" id="main-meals">
 
             <div class="category-title">
+
                 <h2>Main Meals</h2>
+
                 <p>Enjoy our satisfying and delicious meals.</p>
+
             </div>
+
 
             <div class="menu-grid">
 
+
+                <!-- GRILLED CHICKEN -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/grilled chicken.jpg" alt="Grilled Chicken">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/grilled%20chicken.jpg"
+                            alt="Grilled Chicken"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Grilled Chicken</h3>
+
                         <p>Well-seasoned grilled chicken served with our special sauce.</p>
+
                         <div class="price">₦8,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- GRILLED FISH -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/grilledfish.jpg" alt="Grilled Fish">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/grilledfish.jpg"
+                            alt="Grilled Fish"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Grilled Fish</h3>
+
                         <p>Fresh fish grilled with delicious herbs and spices.</p>
+
                         <div class="price">₦10,000</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- EGUSI SOUP -->
                 <div class="menu-card">
-                    <div class="food-image"><img src="images/ift2.jpg" alt=""></div>
-                    <div class="food-info">
-                        <h3>Egusi Soup & Pounded Yam</h3>
-                        <p>Traditional Nigerian egusi soup served with soft pounded yam.</p>
-                        <div class="price">₦7,500</div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/ift2.jpg"
+                            alt="Egusi Soup and Pounded Yam"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
                     </div>
+
+                    <div class="food-info">
+
+                        <h3>Egusi Soup & Pounded Yam</h3>
+
+                        <p>Traditional Nigerian egusi soup served with soft pounded yam.</p>
+
+                        <div class="price">₦7,500</div>
+
+                    </div>
+
                 </div>
+
 
             </div>
+
         </section>
 
-        <!-- CATEGORY 3 -->
+
+
+        <!-- RICE AND PASTA -->
         <section class="menu-category" id="rice-pasta">
 
             <div class="category-title">
+
                 <h2>Rice & Pasta</h2>
+
                 <p>Our special selection of rice and pasta dishes.</p>
+
             </div>
+
 
             <div class="menu-grid">
 
+
+                <!-- JOLLOF RICE -->
                 <div class="menu-card">
-                    <div class="food-image"><img src="images/ift1.jpg" alt=""></div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/ift1.jpg"
+                            alt="Jollof Rice"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Jollof Rice</h3>
+
                         <p>Classic Nigerian jollof rice served with grilled chicken.</p>
+
                         <div class="price">₦6,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- FRIED RICE -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/friedrice.webp" alt="Fried Rice">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/friedrice.webp"
+                            alt="Fried Rice"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Fried Rice</h3>
+
                         <p>Delicious fried rice prepared with vegetables and spices.</p>
+
                         <div class="price">₦6,000</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- CREAMY PASTA -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/creamypasta.webp" alt="Creamy Pasta">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/creamypasta.webp"
+                            alt="Creamy Chicken Pasta"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
 
                     <div class="food-info">
+
                         <h3>Creamy Chicken Pasta</h3>
+
                         <p>Rich and creamy pasta served with tender chicken pieces.</p>
+
                         <div class="price">₦7,500</div>
+
                     </div>
+
                 </div>
+
 
             </div>
+
         </section>
 
-        <!-- CATEGORY 4 -->
+
+
+        <!-- DRINKS -->
         <section class="menu-category" id="drinks">
 
             <div class="category-title">
+
                 <h2>Drinks</h2>
+
                 <p>Refresh yourself with our selection of drinks.</p>
+
             </div>
+
 
             <div class="menu-grid">
 
+
+                <!-- FRUIT JUICE -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/fruitjuice.webp" alt="Fruit Juice">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/fruitjuice.webp"
+                            alt="Fresh Fruit Juice"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
 
                     <div class="food-info">
+
                         <h3>Fresh Fruit Juice</h3>
+
                         <p>Freshly prepared natural fruit juice.</p>
+
                         <div class="price">₦2,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- SOFT DRINKS -->
                 <div class="menu-card">
-                    <div class="food-image"><img src="images/softdrink.webp" alt=""></div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/softdrink.webp"
+                            alt="Assorted Soft Drinks"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Soft Drinks</h3>
+
                         <p>Chilled assorted soft drinks.</p>
+
                         <div class="price">₦1,000</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- HOT CHOCOLATE -->
                 <div class="menu-card">
-                    <div class="food-image"><img src="images/hot choco.webp" alt=""></div>
-                    <div class="food-info">
-                        <h3>Hot Chocolate</h3>
-                        <p>A warm and creamy chocolate beverage.</p>
-                        <div class="price">₦2,000</div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/hot%20choco.webp"
+                            alt="Hot Chocolate"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
                     </div>
+
+                    <div class="food-info">
+
+                        <h3>Hot Chocolate</h3>
+
+                        <p>A warm and creamy chocolate beverage.</p>
+
+                        <div class="price">₦2,000</div>
+
+                    </div>
+
                 </div>
+
 
             </div>
+
         </section>
 
-        <!-- CATEGORY 5 -->
+
+
+        <!-- DESSERTS -->
         <section class="menu-category" id="desserts">
 
             <div class="category-title">
+
                 <h2>Desserts</h2>
+
                 <p>Finish your meal with something sweet.</p>
+
             </div>
+
 
             <div class="menu-grid">
 
+
+                <!-- CHOCOLATE CAKE -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/cake.webp" alt="Cake">
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/cake.webp"
+                            alt="Chocolate Cake"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Chocolate Cake</h3>
+
                         <p>Soft chocolate cake with rich chocolate frosting.</p>
+
                         <div class="price">₦3,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- VANILLA ICE CREAM -->
                 <div class="menu-card">
-                    <div class="food-image"><img src="images/icecream.webp" alt=""></div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/icecream.webp"
+                            alt="Vanilla Ice Cream"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
                     <div class="food-info">
+
                         <h3>Vanilla Ice Cream</h3>
+
                         <p>Smooth and creamy vanilla-flavoured ice cream.</p>
+
                         <div class="price">₦2,500</div>
+
                     </div>
+
                 </div>
 
+
+                <!-- DOUGHNUT -->
                 <div class="menu-card">
-                    <img src="../assets/images/menu/dough.jpg" alt="Dough">
-                    <div class="food-info">
-                        <h3>Glazed Doughnut</h3>
-                        <p>Freshly prepared doughnut with sweet glaze.</p>
-                        <div class="price">₦1,500</div>
+
+                    <div class="food-image">
+
+                        <img
+                            src="../assets/images/menu/dough.jpg"
+                            alt="Glazed Doughnut"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
                     </div>
+
+                    <div class="food-info">
+
+                        <h3>Glazed Doughnut</h3>
+
+                        <p>Freshly prepared doughnut with sweet glaze.</p>
+
+                        <div class="price">₦1,500</div>
+
+                    </div>
+
                 </div>
+
 
             </div>
+
         </section>
+
 
     </main>
 
-    <!-- ===== FOOTER: leader only, do not edit ===== -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 IFT Food Republic. Student project, not a real business.</p>
-    </div>
-  </footer>
-  <!-- ===== END FOOTER ===== -->
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>&copy; 2026 IFT Food Republic. Student project, not a real business.</p>
+
+        </div>
+
+    </footer>
 
 
 
+    <!-- MOBILE NAVIGATION SCRIPT -->
+    <script>
+
+        const navToggle = document.getElementById("nav-toggle");
+
+        const siteNav = document.getElementById("site-nav");
 
 
-  <script>
-    const navToggle = document.getElementById("nav-toggle");
-    const siteNav = document.getElementById("site-nav");
+        navToggle.addEventListener("click", function () {
 
-    navToggle.addEventListener("click", function () {
+            siteNav.classList.toggle("open");
 
-        siteNav.classList.toggle("open");
+            const isOpen = siteNav.classList.contains("open");
 
-        const isOpen = siteNav.classList.contains("open");
+            navToggle.setAttribute("aria-expanded", isOpen);
 
-        navToggle.setAttribute("aria-expanded", isOpen);
+            navToggle.textContent = isOpen ? "Menu" : "Menu";
 
-        navToggle.textContent = isOpen ? "Menu" : "Menu";
+            navToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close menu" : "Open menu"
+            );
 
-    });
-</script>
+        });
+
+    </script>
 
 
 </body>
+
 </html>
